@@ -1,0 +1,580 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    
+}
+body{
+    font-family: "Inter", sans-serif;
+    background: black;
+    
+}
+
+ul, li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+}
+
+nav{
+ padding: 15px 0;
+ background: black;
+}
+
+.mein-menu {
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   gap: 30px;
+}
+.class-1 .mein-menu .logo{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo :hover{
+    background: #351616;
+    color: aliceblue;
+    border-radius: 80px;
+}
+.class-1 .mein-menu .logo img{
+    height: 100%;
+}
+.class-1 .mein-menu .menu{
+
+}
+.mein-menu .menu ul{
+     display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 24px;
+    
+}
+a:hover{
+    background: #8b8181;
+    border: 2px;
+    color: red;
+    border-radius: 10px;
+}
+.class-1 .mein-menu .menu ul li{}
+.class-1 .mein-menu .menu ul, li, a{
+   
+    color: white;
+    font-size: 20px;
+    padding: 10px 15px;
+    gap: 5px;
+}
+.class-1 .mein-menu .buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+.mein-menu .buttons button{
+    background:transparent;
+    border: none;
+    cursor: pointer;
+}
+#banner{
+    background: url(./bgimage.svg) no-repeat center/cover;
+
+    padding-top: 72px;
+    padding-bottom: 150px; 
+}
+.banner-info{
+    color: white;
+}
+.banner-info h1{
+    font-size: 66px;
+    line-height: 96px;
+    font-weight:600;
+    padding-top: 72px;
+}
+.banner-info p{
+    font-size: 20px;
+    line-height: 30px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+}
+.banner-info a{
+    font-weight: 700;
+    font-size: 18px ;
+   line-height: 28px;
+   color:black;
+   padding: 20px 50px;
+   background: white;
+   border-radius: 1000px;
+   
+   
+}
+.food-maker{
+    padding-top: 150px;
+    padding-bottom: 150px;
+    color: white;
+}
+.section-heading h2{
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 70px;
+    padding-bottom: 16px;
+    text-align: center;
+    
+}
+.section-heading p{
+     font-size: 20px;
+    line-height: 30px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+.food-maker .sajib{
+    display: flex;
+    gap: 87px;
+}
+.food-maker .sajib .pera p{
+    width: 513px;
+    line-height: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+.food-maker .sajib .video {
+    height: 490px;
+    width: 570px;
+
+}
+.food-maker .sajib .video img{
+    width: 100%;
+
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+#delicius-food .section-heading, h2{
+    text-align: center;
+    color: white;
+    padding-bottom: 40px;
+}
+#delicius-food .product-info ul{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+}
+#delicius-food .product-info ul li a{
+padding-bottom: 20px;
+    color: #ffff;
+    font-weight:400;
+    font-size: 18px;
+}
+.sajib-miya{
+    padding-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.menu-item5{
+    width: 370px;
+    height: 442px;
+    background: #191919;
+    border-radius: 20px;
+  
+}.menu-item5 .item5:hover{
+     transform: scale(3s); 
+  background: rgb(34, 31, 1);
+    border-radius: 20px;
+}
+
+.menu-item5 .item5 .item5-image{
+    height: 236px;
+    width: 330px;
+    align-items: center;
+    justify-content: center;
+    
+
+    
+}
+.menu-item5 .item5 .item5-image img{
+  
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.menu-item5 .item5 .item5-info{
+    color: white;
+
+
+}
+.menu-item5 .item5 .item5-info .title{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 34px;
+    padding: 10px 20px;
+
+}
+.menu-item5 .item5 .item5-info .description{
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    padding: 10px 20px;
+}
+.price-and-cart{
+
+    display: flex;
+    gap: 225px;
+
+}
+
+.price-and-cart .price{ 
+    padding-bottom: 23px;
+    padding-left: 20px;
+    line-height: 34px;
+    font-size: 24px;
+    font-weight: 700;
+   
+
+}
+.item5-info .price-and-cart .cart{
+    
+
+}
+   
+.item5-info .price-and-cart .cart img{
+    cursor: pointer;
+    padding-bottom: 25px;
+    padding-left: 20px;
+ 
+ 
+}
+
+.menu-item5 button{
+    background: rgb(87, 14, 14);
+}
+.profile:hover{
+    background: #af4343;
+    color: #191919;
+    border-radius: 20px;
+}
+
+.menu-item1 #delicius-food .sajib-miya .button{
+}
+.menu-item1 #delicius-food .sajib-miya .button button{
+    align-items: center;
+    
+    border-radius: 1000px;
+    background: white;
+    color: black;
+    padding: 20px 54px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+
+}
+.rating{
+    padding-top: 150px;
+}
+.rating .quality-food h3{
+     color: white;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    padding-top: 5;
+}
+.rating .quality-food .two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    padding-top: 60px;
+    padding-bottom:30px ;
+}
+.rating .quality-food .two .customer{
+    height: 108px;
+    width: 270px;
+}
+.rating .quality-food .two .customer h1{
+    
+        height: 66px;
+        font-size: 56px;
+        font-weight: 700;
+
+}
+.rating .quality-food .two .customer p{
+    height: 30px;
+    padding-top: 12px;
+}
+
+.fasidul{
+     padding-bottom: 150px;
+    padding-top: 150px;
+    text-align: center;
+}
+.fasidul .islam .section-heading p{
+    color: white;
+    font-size: 20px;
+    line-height: 30px;
+}
+.mim{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.mim button{
+    padding: 20px 54px;
+    border: none;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.clients .clients-say .copy{
+    padding-bottom: 150px;
+    padding-top: 50px;
+display: inline-block;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+   
+}
+
+.profile{
+    border-radius: 20px;
+    padding-top: 28.5px;
+    padding-right: 2.88px;
+    display: flex;
+    background: #191919;
+    height: 371px;
+   
+    gap: 2.88px;
+    color: white;
+}
+.fasidul .profile .picture
+{
+    padding-left: 39px;
+    height: 74px;
+    width: 74px;
+}
+.fasidul .profile .picture img{
+    width: 100%;
+}
+.fasidul .profile .clieants-info{
+}
+.fasidul .profile .clieants-info h3{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+}
+.fasidul .profile .clieants-info p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    padding-top: 5px;
+}
+.fasidul .profile .clieants-info .list-star{
+    height: 12px;
+    width: 12px;
+}
+.fasidul .profile .clieants-info .list-star li{
+    display: flex;
+    justify-content: start;
+    gap: 3px;
+}
+.fasidul .profile .clieants-info .list-star li img{
+    width: 100%;
+    gap: 3px;
+}
+.fasidul .profile .clieants-info .quate {
+    height: 19px;
+    width: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.quate span{
+    width: 100px;
+    height: 100px;
+  color: #8b8181;
+
+}
+.avator-say p{
+    
+    font-size: 18px;
+    font-weight: 28px;
+    overflow: hidden;
+}
+
+.first{
+    width: auto;
+   padding-bottom: 80px;
+    background: white;
+}
+ .first .parents .section-heading h2{
+    color: black;
+    padding-top: 80px;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 90px;
+
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 80px;
+}
+.btn input[type= "email"]{
+    padding-bottom: 20PX;
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-right: 400px;
+    border: 1px solid rgb(17, 15, 15);
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+}
+.btn button{
+    background: black;
+    color: white;
+    padding: 20px 54px;
+    border-radius: 100px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+   
+
+}
+.lalala{
+    
+}
+.find-us{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 135px;
+    color: white;
+     gap: 145px;
+
+}
+.find-us .find-text h1{
+    font-weight: 700;
+    font-size: 50px;
+}
+.find-us .find-text p{
+    line-height: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    padding-bottom: 70px;
+    padding-top: 16px;
+
+}
+.find-us .find-text button{
+    width: 337px;
+   background: rgb(248, 248, 248);
+    color: rgb(0, 0, 0);
+    padding: 20px 54px;
+    border-radius: 100px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;}
+.find-us .find-map {
+    height: 470px;
+    width: 1170px;
+
+}  
+.find-us .find-map iframe{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}  
+footer{
+    background: #191919;
+    width: auto;
+    padding: 80px 135px;
+}
+footer .footer-container{
+    width: 1170px;
+}
+.footer-menu  {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 103px;
+}
+footer .footer-menu .footer-info{
+    color: white;
+}
+footer .footer-menu .footer-info h4{
+    padding-bottom: 6px;
+    font-size: 24px;
+    line-height: 24px;
+    font-weight: 600;
+    
+}
+footer .footer-menu .footer-info p{
+     padding-top: 24px;
+}
+.footer-info .bank-card{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+footer .footer-info .bank-card .master-card{
+    height: 40px;
+    width: 65px;
+}
+footer .footer-info .bank-card .master-card img{
+    border-radius: 20px;
+    width: 100%;
+    background: transparent;
+}
+footer .footer-info .bank-card .visa-card{
+    height: 36px;
+    width: 114px;
+}
+footer .footer-info .bank-card .visa-card img{
+    width: 100%;
+    background:transparent;
+    border-radius: 10px;
+    
+}
+
+.facebook-input{
+
+    padding-bottom: 80px;
+    padding-top: 100px;
+    display: flex;
+    align-items: center;
+    gap: 30px;   
+}
+
+.copy, p {
+    color: white;
+    
+    font-size: 15px;
+}
+.copy, p :hover{
+    border: #351616;
+    color: red;
+}
+footer p:hover {
+  color: #ff69b4;
+  transition: ease-in-out;
+  background: rgb(26, 37, 37); /* light pink */
+}
